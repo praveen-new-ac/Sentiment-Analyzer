@@ -1,0 +1,13 @@
+prefix=E:/2.Sentiment-Analyzer/venv/Library
+exec_prefix=E:/2.Sentiment-Analyzer/venv/Library
+libdir=E:/2.Sentiment-Analyzer/venv/Library/lib
+sharedlibdir=E:/2.Sentiment-Analyzer/venv/Library/lib
+includedir=E:/2.Sentiment-Analyzer/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
